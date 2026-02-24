@@ -1,0 +1,336 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "clear": "Effacer",
+    "viewAll": "Voir tout",
+    "seeMore": "Voir plus",
+    "noResults": "Aucun résultat trouvé",
+    "optional": "(facultatif)",
+    "required": "Champ obligatoire",
+    "or": "ou",
+    "and": "et",
+    "yes": "Oui",
+    "no": "Non",
+    "active": "Actif",
+    "inactive": "Inactif"
+  },
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "cart": "Panier",
+    "account": "Mon compte",
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion",
+    "admin": "Administration",
+    "donations": "Faire un don",
+    "stores": "Nos magasins",
+    "support": "Assistance",
+    "searchPlaceholder": "Rechercher des articles...",
+    "cartCount": "{{count}} article",
+    "cartCount_plural": "{{count}} articles"
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
+      "subtitle": "Connectez-vous à votre compte",
+      "email": "Adresse courriel",
+      "password": "Mot de passe",
+      "rememberMe": "Se souvenir de moi",
+      "forgotPassword": "Mot de passe oublié?",
+      "submit": "Se connecter",
+      "noAccount": "Vous n'avez pas de compte?",
+      "register": "Inscrivez-vous",
+      "error": {
+        "invalidCredentials": "Courriel ou mot de passe invalide.",
+        "emailNotVerified": "Veuillez vérifier votre courriel avant de vous connecter.",
+        "accountDisabled": "Ce compte est désactivé. Veuillez contacter le service à la clientèle."
+      }
+    },
+    "register": {
+      "title": "Créer un compte",
+      "subtitle": "Rejoignez le Club des Super Aubaines",
+      "firstName": "Prénom",
+      "lastName": "Nom de famille",
+      "email": "Adresse courriel",
+      "password": "Mot de passe",
+      "passwordHint": "Au moins 8 caractères avec majuscule, minuscule, chiffre et caractère spécial",
+      "language": "Langue préférée",
+      "french": "Français",
+      "english": "English",
+      "submit": "Créer mon compte",
+      "hasAccount": "Vous avez déjà un compte?",
+      "login": "Connectez-vous",
+      "terms": "En créant un compte, vous acceptez nos conditions d'utilisation.",
+      "success": {
+        "title": "Vérifiez votre courriel!",
+        "message": "Un lien de vérification a été envoyé à {{email}}. Veuillez vérifier votre boîte de réception."
+      },
+      "error": {
+        "emailExists": "Un compte avec ce courriel existe déjà."
+      }
+    },
+    "forgotPassword": {
+      "title": "Mot de passe oublié",
+      "subtitle": "Entrez votre courriel pour recevoir un lien de réinitialisation",
+      "email": "Adresse courriel",
+      "submit": "Envoyer le lien",
+      "backToLogin": "Retour à la connexion",
+      "success": {
+        "title": "Courriel envoyé!",
+        "message": "Si un compte existe avec ce courriel, vous recevrez un lien de réinitialisation sous peu."
+      }
+    },
+    "resetPassword": {
+      "title": "Réinitialiser le mot de passe",
+      "newPassword": "Nouveau mot de passe",
+      "submit": "Réinitialiser",
+      "success": {
+        "title": "Mot de passe modifié!",
+        "message": "Votre mot de passe a été réinitialisé avec succès. Vous pouvez maintenant vous connecter."
+      },
+      "error": {
+        "invalidToken": "Ce lien de réinitialisation est invalide ou expiré."
+      }
+    },
+    "verifyEmail": {
+      "verifying": "Vérification en cours...",
+      "success": {
+        "title": "Courriel vérifié!",
+        "message": "Votre courriel a été vérifié avec succès. Bienvenue au Club des Super Aubaines!"
+      },
+      "error": {
+        "title": "Lien invalide",
+        "message": "Ce lien de vérification est invalide ou expiré. Veuillez vous connecter pour recevoir un nouveau lien."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Des trésors à prix doux",
+      "subtitle": "Découvrez des milliers d'articles de deuxième main soigneusement sélectionnés. Livraison partout au Canada.",
+      "cta": "Magasiner maintenant",
+      "ctaDeals": "Voir les aubaines du jour"
+    },
+    "todayDeals": {
+      "title": "Aubaines du jour",
+      "subtitle": "Les étiquettes {{color}} sont à {{discount}}% de rabais aujourd'hui!",
+      "badge": "AUJOURD'HUI"
+    },
+    "newArrivals": {
+      "title": "Nouveaux arrivages",
+      "subtitle": "Ajoutés dans les dernières 48 heures"
+    },
+    "categories": {
+      "title": "Magasinez par catégorie",
+      "men": "Hommes",
+      "women": "Femmes",
+      "children": "Enfants",
+      "shoes": "Chaussures",
+      "books": "Livres",
+      "jewelry": "Bijoux",
+      "furniture": "Meubles",
+      "household": "Maison",
+      "other": "Divers"
+    },
+    "whyUs": {
+      "title": "Pourquoi magasiner chez nous?",
+      "sustainable": {
+        "title": "Écologique",
+        "desc": "Chaque achat contribue à réduire les déchets textiles."
+      },
+      "affordable": {
+        "title": "Abordable",
+        "desc": "Des prix imbattables sur des articles de qualité."
+      },
+      "delivery": {
+        "title": "Livraison rapide",
+        "desc": "Livraison partout au Canada sous 3 à 7 jours ouvrables."
+      }
+    }
+  },
+  "shop": {
+    "title": "Boutique",
+    "noProducts": "Aucun article ne correspond à vos critères.",
+    "clearFilters": "Effacer les filtres",
+    "filters": {
+      "title": "Filtres",
+      "department": "Rayon",
+      "category": "Catégorie",
+      "size": "Taille",
+      "price": "Prix",
+      "priceRange": "De {{min}}$ à {{max}}$",
+      "tagColor": "Couleur d'étiquette",
+      "condition": "État",
+      "onSaleToday": "Rabais aujourd'hui seulement",
+      "sortBy": "Trier par",
+      "sort": {
+        "newest": "Plus récent",
+        "priceLow": "Prix croissant",
+        "priceHigh": "Prix décroissant",
+        "discount": "Rabais du jour"
+      }
+    },
+    "conditions": {
+      "EXCELLENT": "Excellent",
+      "GOOD": "Bon",
+      "FAIR": "Acceptable"
+    },
+    "departments": {
+      "MEN": "Hommes",
+      "WOMEN": "Femmes",
+      "CHILDREN": "Enfants",
+      "SHOES": "Chaussures",
+      "BOOKS": "Livres",
+      "JEWELRY": "Bijoux",
+      "BEDDING": "Literie",
+      "FURNITURE": "Meubles",
+      "HOUSEHOLD": "Maison",
+      "OTHER": "Divers"
+    }
+  },
+  "product": {
+    "addToCart": "Ajouter au panier",
+    "outOfStock": "Article vendu",
+    "newArrival": "Nouveau",
+    "todayDeal": "AUBAINE DU JOUR",
+    "discount": "{{percent}}% de rabais",
+    "tagColor": "Couleur d'étiquette",
+    "condition": "État",
+    "size": "Taille",
+    "department": "Rayon",
+    "sku": "Référence",
+    "share": "Partager",
+    "watchVideo": "Voir la vidéo",
+    "addedToCart": "Ajouté au panier!",
+    "alreadyInCart": "Déjà dans votre panier."
+  },
+  "cart": {
+    "title": "Mon panier",
+    "empty": "Votre panier est vide",
+    "emptyHint": "Découvrez nos articles de deuxième main",
+    "shopNow": "Magasiner",
+    "subtotal": "Sous-total",
+    "discount": "Rabais",
+    "coupon": "Coupon",
+    "shipping": "Livraison",
+    "total": "Total",
+    "couponCode": "Code coupon",
+    "applyCoupon": "Appliquer",
+    "removeCoupon": "Supprimer le coupon",
+    "couponApplied": "Coupon appliqué!",
+    "couponInvalid": "Code coupon invalide ou expiré.",
+    "proceed": "Passer à la caisse",
+    "remove": "Retirer",
+    "quantity": "Qté"
+  },
+  "checkout": {
+    "title": "Finaliser la commande",
+    "shipping": "Adresse de livraison",
+    "payment": "Paiement",
+    "review": "Vérification",
+    "placeOrder": "Confirmer la commande",
+    "success": {
+      "title": "Commande confirmée!",
+      "message": "Merci pour votre achat. Un courriel de confirmation a été envoyé à {{email}}.",
+      "orderNumber": "Numéro de commande: {{number}}"
+    }
+  },
+  "account": {
+    "title": "Mon compte",
+    "orders": "Mes commandes",
+    "coupons": "Mes coupons",
+    "profile": "Profil",
+    "addresses": "Mes adresses",
+    "support": "Mes demandes",
+    "memberSince": "Membre depuis {{date}}",
+    "memberNumber": "Numéro: {{number}}",
+    "loyaltyPoints": "{{points}} points fidélité"
+  },
+  "support": {
+    "title": "Assistance",
+    "newTicket": "Nouvelle demande",
+    "subject": "Sujet",
+    "category": "Catégorie",
+    "message": "Message",
+    "sendMessage": "Envoyer",
+    "status": {
+      "OPEN": "Ouvert",
+      "IN_PROGRESS": "En cours",
+      "RESOLVED": "Résolu",
+      "CLOSED": "Fermé"
+    },
+    "categories": {
+      "DISCOUNT_INQUIRY": "Question sur les rabais",
+      "ORDER_ISSUE": "Problème de commande",
+      "PRODUCT_QUESTION": "Question sur un article",
+      "OTHER": "Autre"
+    }
+  },
+  "donations": {
+    "title": "Faites un don",
+    "subtitle": "Apportez vos articles et obtenez 20% de rabais sur votre prochain achat!",
+    "howItWorks": "Comment ça fonctionne",
+    "step1": "Apportez vos articles en bon état dans un de nos magasins",
+    "step2": "L'employé valide votre don",
+    "step3": "Recevez votre coupon de 20% par courriel",
+    "findStore": "Trouver un magasin",
+    "logDonation": "Enregistrer mon don en ligne"
+  },
+  "footer": {
+    "description": "Village des Valeurs / Savers Canada — Des aubaines, du style, et un impact positif sur l'environnement.",
+    "quickLinks": "Liens rapides",
+    "shop": "Boutique",
+    "donate": "Faire un don",
+    "stores": "Nos magasins",
+    "support": "Assistance",
+    "legal": "Légal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "accessibility": "Accessibilité",
+    "copyright": "© {{year}} Village des Valeurs / Savers Canada. Tous droits réservés.",
+    "social": "Suivez-nous"
+  },
+  "errors": {
+    "networkError": "Impossible de se connecter au serveur. Vérifiez votre connexion.",
+    "serverError": "Une erreur serveur est survenue. Veuillez réessayer.",
+    "notFound": "Page introuvable",
+    "notFoundMessage": "La page que vous cherchez n'existe pas.",
+    "unauthorized": "Vous devez être connecté pour accéder à cette page.",
+    "forbidden": "Vous n'avez pas les droits pour accéder à cette page.",
+    "goHome": "Retour à l'accueil"
+  },
+  "admin": {
+    "dashboard": "Tableau de bord",
+    "products": "Produits",
+    "orders": "Commandes",
+    "users": "Utilisateurs",
+    "employees": "Employés",
+    "coupons": "Coupons",
+    "discounts": "Rabais",
+    "stores": "Magasins",
+    "donations": "Dons",
+    "support": "Assistance",
+    "kpi": {
+      "salesToday": "Ventes aujourd'hui",
+      "newMembers": "Nouveaux membres",
+      "activeListings": "Articles en vente",
+      "openTickets": "Demandes ouvertes",
+      "todayDiscount": "Rabais du jour"
+    }
+  }
+}

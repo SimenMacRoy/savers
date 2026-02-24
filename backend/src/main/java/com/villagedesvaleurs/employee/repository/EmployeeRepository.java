@@ -1,0 +1,18 @@
+package com.villagedesvaleurs.employee.repository;
+
+import com.villagedesvaleurs.employee.entity.Employee;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+import java.util.UUID;
+
+@Repository
+public interface EmployeeRepository extends JpaRepository<Employee, UUID> {
+
+    Optional<Employee> findByUserId(UUID userId);
+
+    Optional<Employee> findByMatricule(String matricule);
+
+    boolean existsByMatricule(String matricule);
+}

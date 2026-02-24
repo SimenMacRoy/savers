@@ -1,0 +1,336 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "viewAll": "View all",
+    "seeMore": "See more",
+    "noResults": "No results found",
+    "optional": "(optional)",
+    "required": "Required field",
+    "or": "or",
+    "and": "and",
+    "yes": "Yes",
+    "no": "No",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "cart": "Cart",
+    "account": "My account",
+    "login": "Login",
+    "register": "Sign up",
+    "logout": "Logout",
+    "admin": "Admin",
+    "donations": "Donate",
+    "stores": "Our stores",
+    "support": "Support",
+    "searchPlaceholder": "Search items...",
+    "cartCount": "{{count}} item",
+    "cartCount_plural": "{{count}} items"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "subtitle": "Sign in to your account",
+      "email": "Email address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account?",
+      "register": "Sign up",
+      "error": {
+        "invalidCredentials": "Invalid email or password.",
+        "emailNotVerified": "Please verify your email before signing in.",
+        "accountDisabled": "This account has been disabled. Please contact customer support."
+      }
+    },
+    "register": {
+      "title": "Create account",
+      "subtitle": "Join the Super Deals Club",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "password": "Password",
+      "passwordHint": "At least 8 characters with uppercase, lowercase, digit and special character",
+      "language": "Preferred language",
+      "french": "Français",
+      "english": "English",
+      "submit": "Create account",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in",
+      "terms": "By creating an account, you agree to our terms of use.",
+      "success": {
+        "title": "Check your email!",
+        "message": "A verification link has been sent to {{email}}. Please check your inbox."
+      },
+      "error": {
+        "emailExists": "An account with this email already exists."
+      }
+    },
+    "forgotPassword": {
+      "title": "Forgot password",
+      "subtitle": "Enter your email to receive a reset link",
+      "email": "Email address",
+      "submit": "Send reset link",
+      "backToLogin": "Back to login",
+      "success": {
+        "title": "Email sent!",
+        "message": "If an account exists with that email, you will receive a reset link shortly."
+      }
+    },
+    "resetPassword": {
+      "title": "Reset password",
+      "newPassword": "New password",
+      "submit": "Reset password",
+      "success": {
+        "title": "Password changed!",
+        "message": "Your password has been reset successfully. You can now sign in."
+      },
+      "error": {
+        "invalidToken": "This reset link is invalid or expired."
+      }
+    },
+    "verifyEmail": {
+      "verifying": "Verifying...",
+      "success": {
+        "title": "Email verified!",
+        "message": "Your email has been verified successfully. Welcome to the Super Deals Club!"
+      },
+      "error": {
+        "title": "Invalid link",
+        "message": "This verification link is invalid or expired. Please sign in to receive a new link."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Treasures at great prices",
+      "subtitle": "Discover thousands of carefully curated second-hand items. Delivery across Canada.",
+      "cta": "Shop now",
+      "ctaDeals": "Today's deals"
+    },
+    "todayDeals": {
+      "title": "Today's deals",
+      "subtitle": "{{color}} tags are {{discount}}% off today!",
+      "badge": "TODAY"
+    },
+    "newArrivals": {
+      "title": "New arrivals",
+      "subtitle": "Added in the last 48 hours"
+    },
+    "categories": {
+      "title": "Shop by category",
+      "men": "Men",
+      "women": "Women",
+      "children": "Children",
+      "shoes": "Shoes",
+      "books": "Books",
+      "jewelry": "Jewelry",
+      "furniture": "Furniture",
+      "household": "Household",
+      "other": "Other"
+    },
+    "whyUs": {
+      "title": "Why shop with us?",
+      "sustainable": {
+        "title": "Sustainable",
+        "desc": "Every purchase helps reduce textile waste."
+      },
+      "affordable": {
+        "title": "Affordable",
+        "desc": "Unbeatable prices on quality items."
+      },
+      "delivery": {
+        "title": "Fast delivery",
+        "desc": "Delivery across Canada in 3–7 business days."
+      }
+    }
+  },
+  "shop": {
+    "title": "Shop",
+    "noProducts": "No items match your criteria.",
+    "clearFilters": "Clear filters",
+    "filters": {
+      "title": "Filters",
+      "department": "Department",
+      "category": "Category",
+      "size": "Size",
+      "price": "Price",
+      "priceRange": "${{min}} to ${{max}}",
+      "tagColor": "Tag color",
+      "condition": "Condition",
+      "onSaleToday": "On sale today only",
+      "sortBy": "Sort by",
+      "sort": {
+        "newest": "Newest first",
+        "priceLow": "Price: Low to high",
+        "priceHigh": "Price: High to low",
+        "discount": "Today's deals"
+      }
+    },
+    "conditions": {
+      "EXCELLENT": "Excellent",
+      "GOOD": "Good",
+      "FAIR": "Fair"
+    },
+    "departments": {
+      "MEN": "Men",
+      "WOMEN": "Women",
+      "CHILDREN": "Children",
+      "SHOES": "Shoes",
+      "BOOKS": "Books",
+      "JEWELRY": "Jewelry",
+      "BEDDING": "Bedding",
+      "FURNITURE": "Furniture",
+      "HOUSEHOLD": "Household",
+      "OTHER": "Other"
+    }
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "outOfStock": "Sold",
+    "newArrival": "New",
+    "todayDeal": "TODAY'S DEAL",
+    "discount": "{{percent}}% off",
+    "tagColor": "Tag color",
+    "condition": "Condition",
+    "size": "Size",
+    "department": "Department",
+    "sku": "SKU",
+    "share": "Share",
+    "watchVideo": "Watch video",
+    "addedToCart": "Added to cart!",
+    "alreadyInCart": "Already in your cart."
+  },
+  "cart": {
+    "title": "My cart",
+    "empty": "Your cart is empty",
+    "emptyHint": "Discover our second-hand items",
+    "shopNow": "Shop now",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "coupon": "Coupon",
+    "shipping": "Shipping",
+    "total": "Total",
+    "couponCode": "Coupon code",
+    "applyCoupon": "Apply",
+    "removeCoupon": "Remove coupon",
+    "couponApplied": "Coupon applied!",
+    "couponInvalid": "Invalid or expired coupon code.",
+    "proceed": "Proceed to checkout",
+    "remove": "Remove",
+    "quantity": "Qty"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping": "Shipping address",
+    "payment": "Payment",
+    "review": "Review",
+    "placeOrder": "Place order",
+    "success": {
+      "title": "Order confirmed!",
+      "message": "Thank you for your purchase. A confirmation email has been sent to {{email}}.",
+      "orderNumber": "Order number: {{number}}"
+    }
+  },
+  "account": {
+    "title": "My account",
+    "orders": "My orders",
+    "coupons": "My coupons",
+    "profile": "Profile",
+    "addresses": "My addresses",
+    "support": "My requests",
+    "memberSince": "Member since {{date}}",
+    "memberNumber": "Number: {{number}}",
+    "loyaltyPoints": "{{points}} loyalty points"
+  },
+  "support": {
+    "title": "Support",
+    "newTicket": "New request",
+    "subject": "Subject",
+    "category": "Category",
+    "message": "Message",
+    "sendMessage": "Send",
+    "status": {
+      "OPEN": "Open",
+      "IN_PROGRESS": "In progress",
+      "RESOLVED": "Resolved",
+      "CLOSED": "Closed"
+    },
+    "categories": {
+      "DISCOUNT_INQUIRY": "Discount inquiry",
+      "ORDER_ISSUE": "Order issue",
+      "PRODUCT_QUESTION": "Product question",
+      "OTHER": "Other"
+    }
+  },
+  "donations": {
+    "title": "Make a donation",
+    "subtitle": "Bring your items and get 20% off your next purchase!",
+    "howItWorks": "How it works",
+    "step1": "Bring your items in good condition to one of our stores",
+    "step2": "An employee validates your donation",
+    "step3": "Receive your 20% off coupon by email",
+    "findStore": "Find a store",
+    "logDonation": "Log my donation online"
+  },
+  "footer": {
+    "description": "Village des Valeurs / Savers Canada — Great deals, great style, positive environmental impact.",
+    "quickLinks": "Quick links",
+    "shop": "Shop",
+    "donate": "Donate",
+    "stores": "Our stores",
+    "support": "Support",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "accessibility": "Accessibility",
+    "copyright": "© {{year}} Village des Valeurs / Savers Canada. All rights reserved.",
+    "social": "Follow us"
+  },
+  "errors": {
+    "networkError": "Unable to connect to the server. Check your connection.",
+    "serverError": "A server error occurred. Please try again.",
+    "notFound": "Page not found",
+    "notFoundMessage": "The page you are looking for does not exist.",
+    "unauthorized": "You must be signed in to access this page.",
+    "forbidden": "You do not have permission to access this page.",
+    "goHome": "Back to home"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "users": "Users",
+    "employees": "Employees",
+    "coupons": "Coupons",
+    "discounts": "Discounts",
+    "stores": "Stores",
+    "donations": "Donations",
+    "support": "Support",
+    "kpi": {
+      "salesToday": "Sales today",
+      "newMembers": "New members",
+      "activeListings": "Active listings",
+      "openTickets": "Open tickets",
+      "todayDiscount": "Today's discount"
+    }
+  }
+}
